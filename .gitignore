@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.app/
+*.saver/
+*.dSYM/
+/Desktop/
+/generated_images/
+.env
+.env.*
+*.p12
+*.mobileprovision
