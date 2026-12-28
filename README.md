@@ -1,5 +1,9 @@
 # BubbleMac
 
+**[Download BubbleMac 1.2 for macOS (ZIP, 1.94 MB)](https://github.com/sittipas/BubbleMac/releases/download/v1.2/BubbleMac-1.2-universal.zip)** · [Release notes and SHA-256](https://github.com/sittipas/BubbleMac/releases/tag/v1.2)
+
+Apple silicon and Intel · macOS 12 Monterey or later · No Xcode required
+
 Remember leaving your Windows 7 desktop alone just long enough for the **Bubbles** screensaver to kick in? BubbleMac brings that little bit of nostalgia to macOS. Iridescent bubbles drift over your open windows, bounce off one another and pop in a wave from your pointer when you come back.
 
 <p align="center">
@@ -8,7 +12,17 @@ Remember leaving your Windows 7 desktop alone just long enough for the **Bubbles
 
 BubbleMac is a native Swift menu bar app. It runs locally with no third-party dependencies. There's also a separate screen saver for people who prefer a dark background.
 
-[Build and run](#build-and-run) · [Controls](#controls) · [Screenshots](#screenshots) · [Troubleshooting](#troubleshooting)
+[Install](#install) · [Build from source](#build-and-run) · [Controls](#controls) · [Screenshots](#screenshots) · [Troubleshooting](#troubleshooting)
+
+## Install
+
+1. Unzip `BubbleMac-1.2-universal.zip` and drag **BubbleMac.app** into **Applications**.
+2. Open BubbleMac and choose **Show Bubbles Now**. Move the pointer to pop the bubbles.
+3. Click the two-bubble icon in the menu bar to set the idle delay. The default is two minutes.
+
+**First launch** — The app is signed locally (ad hoc) and has not been notarized by Apple. If macOS blocks it, review [Apple’s guidance on opening downloaded apps](https://support.apple.com/en-us/102445) or build it from source below.
+
+The ZIP contains the menu bar app. To get the optional `BubbleMac.saver` bundle, use the source build.
 
 ## Build and run
 
